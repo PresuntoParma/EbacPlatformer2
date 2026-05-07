@@ -13,6 +13,7 @@ public class ItemCollectableBase : MonoBehaviour
     private void Awake()
     {
         if (particleSystem != null) particleSystem.transform.SetParent(null);
+        if (audioSource != null) audioSource.transform.SetParent(null);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

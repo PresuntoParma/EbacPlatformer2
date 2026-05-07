@@ -19,6 +19,20 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!245 &-5345821701440941065
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cave
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: b6559fd19dead7d469b3e93d873f0eb9
+  m_FloatValues:
+    d02e46f8268a6de478355d2fdbc8b682: 5.545087
+    b1ff357901586474b85858b1fb513f79: 0
+    5cb2628d4fad256418f06f6ae14af188: -80
+  m_TransitionOverrides: {}
 --- !u!244 &-3092506256457681278
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -59,6 +73,7 @@ AudioMixerController:
   m_Snapshots:
   - {fileID: 24500006}
   - {fileID: 3429629881791378993}
+  - {fileID: -5345821701440941065}
   m_StartSnapshot: {fileID: 24500006}
   m_SuspendThreshold: -80
   m_EnableSuspend: 1
@@ -75,7 +90,7 @@ AudioMixerController:
     - bdaefccacede67e49a901600d10d2b00
     name: View
   m_CurrentViewIndex: 0
-  m_TargetSnapshot: {fileID: 24500006}
+  m_TargetSnapshot: {fileID: -5345821701440941065}
 --- !u!243 &24300002
 AudioMixerGroupController:
   m_ObjectHideFlags: 0

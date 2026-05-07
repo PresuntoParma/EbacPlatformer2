@@ -9,8 +9,14 @@ public class GunBase : MonoBehaviour
     public Transform positionToShoot;
     public float timeBetweenShoot = .3f;
     public Transform playerSideReference;
+    public AudioSource audioS;
 
     private Coroutine _currentCoroutine;
+
+    private void Start()
+    {
+        audioS.playOnAwake = false;
+    }
 
     private void Update()
     {
@@ -41,5 +47,12 @@ public class GunBase : MonoBehaviour
         var projectile = Instantiate(prefabProjectile);
         projectile.transform.position = positionToShoot.position;
         projectile.side = playerSideReference.transform.localScale.x;
+        Sound();
+    }
+
+    public void Sound()
+    {
+        
+        audioS.Play();
     }
 }
